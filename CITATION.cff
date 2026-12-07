@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use these baselines, please cite them as below."
+type: dataset
+title: "firru-os-baselines: what stock operating systems listen on, admit and talk to"
+abstract: >-
+  Raw measurements of fresh operating system installs in throwaway VMs: the
+  listening sockets with their processes and services, the firewall as
+  enforced, and osquery datapoints, for stock Windows Server and Windows 11,
+  common Windows server roles and domain members, AlmaLinux, Fedora and Ubuntu
+  with their standard package groups, and single Ubuntu packages. Diffing a
+  real host against the matching baseline leaves what was added, removed or
+  opened on that host. The pipeline that produced the runs is included.
+authors:
+  - family-names: Pietikäinen
+    given-names: Pekka
+    affiliation: University of Oulu
+    orcid: "https://orcid.org/0000-0002-0878-3973"
+version: 1.0.0
+date-released: 2026-12-07
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+repository-code: https://github.com/ouspg/firru-os-baselines
+keywords:
+  - network security
+  - firewall
+  - baseline
+  - listening sockets
+  - operating systems
