@@ -313,7 +313,10 @@ Either way a run that already has a directory is not started again.
 
 - **Data and text:** the runs, sets, findings and documentation are
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (`LICENSE`). Cite
-  the repository, or the paper once it is out.
+  the Zenodo record,
+  [doi:10.5281/zenodo.24919715](https://doi.org/10.5281/zenodo.24919715)
+  (`CITATION.cff`), and for the method the firru paper,
+  [arXiv:2612.10437](https://arxiv.org/abs/2612.10437).
 - **Code:** the scripts in `bin/`, `pipeline/`, `analysis/` and `export/`, and
   the scripts and templates each run copies into `recipe/` (firru's collectors
   in `recipe/tools/` among them), are Apache 2.0 (`LICENSES/Apache-2.0.txt`).
